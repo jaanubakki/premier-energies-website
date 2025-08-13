@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-offwhite text-charcoal font-body;
+  overscroll-behavior: none;
+}
+
+.hero-text {
+  @apply font-display text-6xl md:text-8xl leading-tight text-navy;
+}
